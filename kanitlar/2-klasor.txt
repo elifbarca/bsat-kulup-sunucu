@@ -1,0 +1,2 @@
+drwxrwxr-x 2 elif kulup 4096 Dec  5 15:20 /srv/kulup
+kulup:x:1001:elif

@@ -23,4 +23,4 @@ Port: 8065
 
 ## Yapay zekâ kullanımı
 
-Bu ödevde Claude (Anthropic) yapay zekâ aracından yardım aldım: ödev adımlarını anlamak, WSL kurulumu, komutların ne işe yaradığını öğrenmek için. Bütün komutları kendi Ubuntu terminalimde çalıştırıp çıktıları kendim kontrol ettim.Hata aldığım yerlerde yapay zeka ile hatanın nedeni ve çözümlerinde beraber çalışıldı.Readme'deki adımlarda neler yaptığımı kendim yazdım. Yazdıklarımın anlatım bozukluğu giderilmesi için yapay zekadan destek aldım.
+Bu ödevde Claude (Anthropic) yapay zekâ aracından yardım aldım: ödev adımlarını anlamak, WSL kurulumu, komutların ne işe yaradığını öğrenmek için. Bütün komutları kendi Ubuntu terminalimde çalıştırıp çıktıları kendim kontrol ettim. `duyuru.sh` içindeki iki "TAMAMLAYIN" satırını yapay zekadan yardım alarak yaptım. Hata aldığım yerlerde yapay zeka ile hatanın nedeni ve çözümlerinde beraber çalışıldı. Readme'deki adımlarda neler yaptığımı kendim yazdım. Yazdıklarımın anlatım bozukluğu giderilmesi için yapay zekadan destek aldım.
